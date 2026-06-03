@@ -7,7 +7,7 @@ TrustLayer is a web security awareness platform designed to demonstrate secure a
 - Secure vs Insecure Input Handling
 - Frontend Validation Examples
 - Security Awareness Demonstrations
-- Interactive User Interface
+- Interactive User Interface 
 - Responsive Design
 
 ## Tech Stack
