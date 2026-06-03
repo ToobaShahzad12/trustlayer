@@ -23,7 +23,7 @@ The project was developed to help students and developers understand common secu
 
 ## Live Demo
 
-[Add Deployment Link]
+trustlayer-zeta.vercel.app
 
 ## Installation
 
